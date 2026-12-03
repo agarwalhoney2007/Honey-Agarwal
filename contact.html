@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact &amp; Bookings | Kuaad Brothers</title>
+    <!-- Google Font for headings (Playfair Display) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap">
+    <!-- Our one external stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- CONTACT PAGE -->
+
+    <!-- ===== NAVBAR (same on every page, sticky at the top) ===== -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="brand">Kuaad <span>Brothers</span></a>
+
+            <!-- The menu: hidden on phones until the Menu button is tapped -->
+            <nav id="nav-menu" class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+                <a href="contact.html" class="btn btn-gold nav-cta">Book a visit</a>
+            </nav>
+
+            <div class="nav-buttons">
+                <button type="button" id="theme-toggle" class="nav-btn">☾ Dark</button>
+                <button type="button" id="menu-toggle" class="nav-btn menu-btn">☰ Menu</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== PAGE TITLE ===== -->
+        <section class="page-title">
+            <div class="container">
+                <h1>Contact &amp; Bookings</h1>
+                <p>Book a shop visit or ask about wholesale and retail orders.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container contact-grid">
+
+                <!-- ===== INQUIRY FORM =====
+                     mailto opens the visitor's email app.
+                     Only fields with a "name" are sent:
+                     "subject" fills the email subject and "body" fills the email text. -->
+                <form id="contact-form" class="contact-form" action="mailto:agarwalhoney55@gmail.com">
+                    <h2 class="section-title left">Send an Inquiry</h2>
+                    <p class="muted">Fields marked * are required. "Send inquiry" opens your email app.</p>
+
+                    <div class="form-group">
+                        <label class="field-label">Your name *
+                            <input type="text" id="name" class="text-input" minlength="2" maxlength="50" required>
+                        </label>
+                        <span id="name-hint" class="hint">At least 2 letters</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="field-label">Your email *
+                            <input type="email" id="email" class="text-input" maxlength="80" required>
+                        </label>
+                        <span id="email-hint" class="hint">For example: name@example.com</span>
+                    </div>
+
+                    <div class="form-group">
+                        <p class="field-label">I want to *</p>
+                        <label class="option"><input type="radio" name="subject" value="Booking: shop visit" required> Book a shop visit</label>
+                        <label class="option"><input type="radio" name="subject" value="Inquiry: wholesale order"> Place a wholesale order</label>
+                        <label class="option"><input type="radio" name="subject" value="Inquiry: retail order"> Place a retail order</label>
+                    </div>
+
+                    <div class="form-group">
+                        <p class="field-label">Interested in</p>
+                        <div class="option-grid">
+                            <label class="option"><input type="checkbox" class="interest" value="Necklaces"> Necklaces</label>
+                            <label class="option"><input type="checkbox" class="interest" value="Earrings"> Earrings</label>
+                            <label class="option"><input type="checkbox" class="interest" value="Bangles"> Bangles</label>
+                            <label class="option"><input type="checkbox" class="interest" value="Bridal Sets"> Bridal Sets</label>
+                            <label class="option"><input type="checkbox" class="interest" value="Rings"> Rings</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="field-label">Your message *
+                            <input type="text" id="message" name="body" class="text-input" minlength="10" maxlength="300" required>
+                        </label>
+                        <span id="message-hint" class="hint">At least 10 characters</span>
+                    </div>
+
+                    <button type="submit" class="btn btn-gold btn-block">Send inquiry</button>
+                    <p id="form-status" class="form-status"></p>
+                </form>
+
+                <!-- ===== SHOP DETAILS + HOURS TABLE ===== -->
+                <div class="info-card">
+                    <h2 class="section-title left">Visit the Shop</h2>
+                    <p><span class="bold">Address:</span> Bhuleshwar, Mumbai 400002</p>
+                    <p><span class="bold">Email:</span> agarwalhoney55@gmail.com</p>
+
+                    <h3>Opening Hours</h3>
+                    <table class="hours-table">
+                        <thead>
+                            <tr>
+                                <th>Day</th>
+                                <th>Time</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Monday – Saturday</td>
+                                <td>10:00 am – 8:00 pm</td>
+                            </tr>
+                            <tr>
+                                <td>Sunday</td>
+                                <td>Closed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER (same on every page) ===== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h2 class="footer-title">Kuaad Brothers</h2>
+                <p>Artificial jewellery, wholesale and retail, since 2004.</p>
+            </div>
+            <div>
+                <h2 class="footer-title">Quick Links</h2>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="footer-title">Visit Us</h2>
+                <p>Bhuleshwar, Mumbai 400002</p>
+                <p>Mon – Sat: 10am – 8pm<br>Sunday: Closed</p>
+                <p>Email: agarwalhoney55@gmail.com</p>
+            </div>
+        </div>
+        <div class="container">
+            <p class="footer-bottom">© 2026 Kuaad Brothers. Website made by Honey Nirmal Agarwal as a student project.</p>
+        </div>
+    </footer>
+
+    <!-- Our one JavaScript file, loaded at the end of the body -->
+    <script src="script.js"></script>
+</body>
+</html>
